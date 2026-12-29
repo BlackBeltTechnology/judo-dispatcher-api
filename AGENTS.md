@@ -76,14 +76,14 @@ This is a single-module project (no Maven submodules). All source lives in `hu.b
 - **Google Guava** (30.0-jre) — runtime utility library
 - **Gson** (2.9.1) — JSON serialization
 - **SLF4J** (2.0.16) — logging facade
-- **Lombok** (1.18.34) — `@Builder`, `@Getter`, `@AllArgsConstructor` code generation
+- **Lombok** (1.18.48) — `@Builder`, `@Getter`, `@AllArgsConstructor` code generation
 
 ### Build & Quality
 - **Maven 3.9.4** with Maven Wrapper (`./mvnw`)
 - **JUnit 5** (5.9.1) — unit testing
-- **Mockito** (4.8.0) — mocking framework
+- **Mockito** (5.25.0) — mocking framework
 - **Hamcrest** (2.2) — matcher assertions
-- **JaCoCo** (0.8.12) — code coverage
+- **JaCoCo** (0.8.16) — code coverage
 - **SonarQube** (sonar-maven-plugin 3.9.1.2184) — static analysis
 - **maven-bundle-plugin** (5.1.8) — OSGi bundle generation
 - **flatten-maven-plugin** (1.3.0) — CI-friendly POM flattening
